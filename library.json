@@ -1,0 +1,34 @@
+{
+    "books": [
+        {
+            "id": "B-2RXSZ",
+            "title": "Game of Thrones",
+            "author": "sandeep",
+            "total_copies": 30,
+            "available_copies": 30,
+            "added_on": "2026-05-31 09:43:31"
+        },
+        {
+            "id": "B-KAVLJ",
+            "title": "Breaking bad",
+            "author": "ramlal",
+            "total_copies": 25,
+            "available_copies": 25,
+            "added_on": "2026-05-31 10:19:39"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-C93PQ",
+            "name": "sandeep",
+            "email": "sandeep@gmail.com",
+            "borrowed": []
+        },
+        {
+            "id": "M-8UPI7",
+            "name": "sandy",
+            "email": "sandy@gmail.com",
+            "borrowed": []
+        }
+    ]
+}
